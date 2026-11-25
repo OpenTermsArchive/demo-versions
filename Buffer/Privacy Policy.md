@@ -1,7 +1,7 @@
 Privacy Policy
 --------------
 
-_Last updated: September 30, 2024_
+_Last updated: November 25, 2026_
 
 Buffer provides this Privacy Policy to inform you of our policies and procedures regarding the collection, use, protection, and disclosure of Personal Information received from your use of this website, located at [https://buffer.com](https://buffer.com/) (“Site”), as well as all related websites including our subdomains, applications, browser extensions, and other services provided by us (collectively, together with the Site, our “Service”), and in connection with our customer, vendor, and partner relationships. This Privacy Policy also tells you about your rights and choices with respect to your Personal Information, and how you can reach us to update your contact information or get answers to questions you may have about our privacy practices.
 
@@ -93,6 +93,12 @@ Buffer may allow you to connect a Google Business Profile to your Buffer account
 #### YouTube
 
 Buffer may allow you to connect a YouTube channel to your Buffer account, in which case we will access certain information from Google and YouTube regarding your account. In particular, we may collect profile image, display name, profile ID, access tokens, existing videos. This includes the details of your video and engagement data (such as click rates, likes, re-shares, impressions, as well as general engagement counts), to the extent permitted by applicable law. This data will only be used by Buffer to provide you with the Service you expect and will not be shared with any third parties. More information on Google’s Privacy Policy can be found [here](https://policies.google.com/privacy). Buffer uses YouTube API Services and by using the YouTube integration via Buffer, you agree to be bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). You may revoke access to Buffer ingesting your YouTube data via your [Google security settings page](https://security.google.com/settings/).
+
+#### Google Drive and Google Photos
+
+Buffer may allow you to add photos, videos and other files from Google Drive or Google Photos to your posts. Buffer only accesses the files you select in Google’s picker, and cannot see, change or delete any other files in your Google account. Buffer copies the files you select into your Buffer account so you can use them in your posts. This data will only be used by Buffer to provide you with the Service you expect.
+
+Buffer’s use and transfer of information received from Google APIs to any other app will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Buffer does not use raw, aggregated or derived data received from Google Workspace or Google Photos APIs to create, train or improve generalized or foundational artificial intelligence or machine learning models. If you choose to use one of Buffer’s AI features, such as generating alt text, on media you added from Google Drive or Google Photos, that media is processed only to provide that feature to you. You may revoke Buffer’s access to your Google Drive and Google Photos via your [Google security settings page](https://security.google.com/settings/).
 
 #### Threads
 
