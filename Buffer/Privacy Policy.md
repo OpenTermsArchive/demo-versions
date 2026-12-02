@@ -51,6 +51,8 @@ When you make payments through the Service, you will need to provide Personal In
 
 In order to allow you to post to your social media platforms, we may ask you to provide your username, account ids, social handle, timezones, and email address.
 
+**We also collect the content of any posts you draft using our Service.**
+
 #### Other
 
 We may also collect your contact details when you provide them in the context of our customer, vendor, and partner relationships.
@@ -149,7 +151,7 @@ We may use the Personal Information we obtain about you to:
 
 We may disclose the Personal Information we collect about you as described below or otherwise disclosed to you at the time the data is collected, including with:
 
-We engage certain trusted third parties to perform functions and provide services to us, including hosting and maintenance, error monitoring, debugging, performance monitoring, billing, customer relationship, database storage and management, and direct marketing campaigns. We may share your personal information with these third parties, but only to the extent necessary to perform these functions and provide such services. We also require these third parties to maintain the privacy and security of the personal information they process on our behalf.
+We engage certain trusted third parties to perform functions and provide services to us, including hosting and maintenance, error monitoring, debugging, performance monitoring, **analytics**, billing, customer relationship, database storage and management, and direct marketing campaigns. We may share your personal information with these third parties, but only to the extent necessary to perform these functions and provide such services. We also require these third parties to maintain the privacy and security of the personal information they process on our behalf. **Some of these third parties provide artificial intelligence services that provide backend support for our Service.**
 
 #### Compliance with Laws and Law Enforcement
 
