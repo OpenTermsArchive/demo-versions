@@ -151,6 +151,7 @@ UptimeRobot uses the following products/services (which are all [GDPR compliant]
 *   **ClickHouse Cloud:** for storing request and notification delivery logs.
 *   **ScyllaDB:** for storing incident records and activity logs.
 *   **Unleash:** for feature flags and experiments.
+*   **PostHog:** for product analytics and feature flags in the dashboard.
 *   **Plivo:** for sending SMS and voice notifications.
 *   **OneSignal:** for sending mobile push notifications.
 *   **Expo:** for building and updating the mobile applications.
@@ -166,7 +167,7 @@ UptimeRobot uses the following products/services (which are all [GDPR compliant]
 *   **Sentry:** for logging errors and bugs.
 *   **Linear:** for issue tracking and product development.
 *   **User.com:** for CRM service, behavioral messages and updates about product.
-*   **Intercom.com:** for CRM service, customer support, online chat, behavioral messages and updates about product.
+*   **Intercom.com:** for CRM service, customer support (including its support agent, Fin), online chat, behavioral messages and updates about product.
 *   **Pipedrive:** for CRM, managing sales and customer accounts.
 *   **Calendly:** for scheduling meetings and demos.
 *   **n8n Cloud:** for automating enquiry routing and internal processes.
@@ -175,6 +176,8 @@ UptimeRobot uses the following products/services (which are all [GDPR compliant]
 *   **TL;DV:** for recording and transcribing meetings.
 *   **Sendgrid.com:** for sending emails, e.g. account related, occasional deal offers, etc.
 *   **Amazon SES:** for sending product and marketing emails.
+*   **Resend:** for sending emails.
+*   **Mailjet:** for sending emails.
 *   **Google Ads:** for advertising conversion tracking, remarketing and auto-pausing ads during downtimes.
 *   **Facebook Ads:** for advertising conversion tracking, remarketing and auto-pausing ads during downtimes.
 *   **Criteo:** for advertising retargeting.
@@ -182,15 +185,17 @@ UptimeRobot uses the following products/services (which are all [GDPR compliant]
 *   **Reditus:** for affiliate and referral tracking.
 *   **Microsoft Clarity:** To capture how you use and interact with our website through behavioral metrics, heatmaps, and session replay to improve and market our products/services. Website usage data is captured using first and third-party cookies and other tracking technologies to determine the popularity of products/services and online activity. Additionally, we use this information for app and web site optimization and advertising. For more information about how Microsoft collects and uses your data, visit the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement).
 *   **Retool:** for internal account and subscription management.
-*   **Google Workspace:** for business email, documents and file storage.
+*   **Google Workspace:** for business email, documents and file storage, including its AI assistant (Gemini).
 *   **Slack:** for internal communication and support escalation.
 *   **Notion:** for internal knowledge management and contract records.
 *   **Loom:** for screen recordings and video messages.
+*   **Anthropic:** for AI assistance in customer support, software development, analytics and reporting.
+*   **OpenAI:** for AI assistance in customer support, software development, analytics and reporting.
 
 “Subscribe to updates” feature on Status pages
 ----------------------------------------------
 
-Status page is a voluntary option to showcase your uptime to your customers. With the PRO plan you can enable the subscription feature allowing your customers to subscribe to the announcements and updates you’ll share on your status page. These emails are sent from our servers.
+Status page is a voluntary option to showcase your uptime to your customers. You can enable the subscription feature allowing your customers to subscribe to the announcements and updates you’ll share on your status page. These emails are sent from our servers.
 
 Such a customer will subscribe using his email address. This customer needs to confirm his subscription through an email he’ll receive to his inbox. His email address is stored in our database and the owner of the status page doesn’t have access to it and can’t view it anywhere.
 
@@ -207,6 +212,7 @@ When making material changes to this Privacy Policy, we will provide advance not
 
 **Change log:**
 
+*   _October 30, 2026 (effective December 1, 2026):_ Added Anthropic, OpenAI, Resend, Mailjet and PostHog to the list of sub-processors.
 *   _August 28, 2026:_ Added Cookiebot to the list of sub-processors.
 *   _August 19, 2026:_ Added 25 sub-processors and updated the Google Ads and Facebook Ads entries.
 *   _April 16, 2026:_ Replaced Rollbar with Sentry in the list of sub-processors.
