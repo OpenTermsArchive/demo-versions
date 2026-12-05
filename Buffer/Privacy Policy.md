@@ -278,9 +278,11 @@ A user can request access to a copy of the personal data that we have collected.
 
 If a user asks to change their information, we can do so within our admin portal. If a user has a modification to make, they can reach out to us at [privacy@buffer.com](mailto:privacy@buffer.com).
 
-### Data Protection Agreement
+### Data Processing Addendum
 
-We have created a legal agreement that users and external parties can receive from us, promising the protection all personally identifiable information that we collect and store. [See the full agreement](https://dochub.com/buffer/Xv7zYW5RnzkbEZR2A9egxG/buffer-data-processing-addendum).
+We’ve created a legal agreement that sets out how we protect the personally identifiable information we collect and store.
+
+Our Data Processing Addendum (DPA), including the EU Standard Contractual Clauses, is already signed by Buffer. To complete it, [open the DPA](https://dochub.com/buffer/Xv7zYW5RnzkbEZR2A9egxG/buffer-data-processing-addendum), click “Fill a Copy,” enter your details, and sign. We’ll receive your signed copy automatically, so there’s no need to send it to us. The agreement takes effect on the date you sign, and you’ll be able to download a copy for your records.
 
 ### Use of Cookies and Similar Technology
 
