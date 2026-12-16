@@ -1,7 +1,7 @@
 Privacy Policy
 --------------
 
-_Last updated: November 25, 2026_
+_Last updated: December 15, 2026_
 
 Buffer provides this Privacy Policy to inform you of our policies and procedures regarding the collection, use, protection, and disclosure of Personal Information received from your use of this website, located at [https://buffer.com](https://buffer.com/) (“Site”), as well as all related websites including our subdomains, applications, browser extensions, and other services provided by us (collectively, together with the Site, our “Service”), and in connection with our customer, vendor, and partner relationships. This Privacy Policy also tells you about your rights and choices with respect to your Personal Information, and how you can reach us to update your contact information or get answers to questions you may have about our privacy practices.
 
@@ -17,6 +17,7 @@ Registration with, use of, and access to the Service is subject to this Privacy 
 *   [2\. Personal Information Provided by You](#personal-information-provided-by-you)
 *   [2a. Personal Information Collected from Connected Social Media Accounts](#personal-information-collected-from-connected-social-media-accounts)
 *   [2b. Personal Information Automatically Obtained from Your Interactions with the Service](#personal-information-automatically-obtained-from-your-interactions-with-the-service)
+*   [2c. Personal Information Collected through the Buffer Slack App](#personal-information-collected-through-the-buffer-slack-app)
 *   [3\. How We May Use Your Personal Information](#how-we-may-use-your-personal-information)
 *   [4\. How We Share Your Personal Information](#how-we-share-your-personal-information)
 *   [5\. How We Protect Your Personal Information](#how-we-protect-your-personal-information)
@@ -129,6 +130,24 @@ We may display third-party content on the Service, including third-party adverti
 #### Links to Other Websites
 
 Our Site contains links to other websites. The fact that we link to a website is not an endorsement, authorization or representation of our affiliation with that third party. We do not exercise control over third party websites. These other websites may place their own cookies or other files on your computer, collect data or solicit Personal Information from you. Other sites follow different rules regarding the use or disclosure of the Personal Information you submit to them. We are not responsible for the content, privacy and security practices, and policies of third-party sites or services to which links or access are provided through the Service. We encourage you to read the privacy policies or statements of the other websites you visit.
+
+### 2c. Personal Information Collected through the Buffer Slack App
+
+Buffer may allow you to add the Buffer app to a Slack workspace and connect your Slack user to your Buffer account, so that Buffer can send you notifications in Slack.
+
+#### Information we collect
+
+When the Buffer app is added to a Slack workspace, we collect the workspace ID and name, the Enterprise Grid organization ID (if any), the ID of the Buffer bot user, the permissions granted to the app, an access token, which we store encrypted, and the Buffer account and Slack user ID of the person who added it. When you connect your Slack user to your Buffer account, we collect your Slack user ID, your Slack name (your display name, or your full name or username if you have not set one), the workspace ID, and the ID of your direct message conversation with the Buffer app. For each message we send, we keep the workspace, user, conversation and message identifiers and the type of notification. Your choice of which notifications to receive in Slack is stored with your Buffer account.
+
+The Buffer app can send messages and look up the basic profile of users in your Slack workspace. We only look up the name of the person connecting their Slack user to Buffer. The app cannot read messages, channels, files or email addresses in your Slack workspace. Slack also sends us information when you use the app, such as user and workspace identifiers when you open the app or press a button in it. We use this information only to respond to that request and do not store it, except in error logs that we keep for troubleshooting.
+
+#### How we use it
+
+This data will only be used by Buffer to send you the notifications you have chosen, such as Notes activity, mentions, approvals, post status and channel connection updates, to let you manage those notifications from Slack, and to show which Slack user is connected in Buffer’s settings. We do not use Slack data to train AI models. The messages we send contain Buffer content, such as note text, post details and channel names. Once delivered, they are stored by Slack under your organization’s agreement with Slack. More information on Slack’s Privacy Policy can be found [here](https://slack.com/trust/privacy/privacy-policy).
+
+#### How long we keep it
+
+We keep the record of each message we send for 30 days, so we can update or retry it. You can disconnect your Slack user from the Buffer app’s Home tab in Slack or from Buffer’s settings at any time, which deletes the connection. When the Buffer app is removed from a workspace, or its access is revoked, we delete the access token. When Slack tells us about the removal, we also delete every connected Slack user and every message record for that workspace. If that does not happen, connected Slack users stay until they are disconnected or the workspace is disconnected from Buffer’s settings, and message records still expire after 30 days. We keep a record that the workspace was connected (its ID and name, who added the app, and when) until it is disconnected from Buffer’s settings or the Buffer organization is deleted. Deleting your Buffer account removes your Slack connections, and deleting your Buffer organization removes its Slack data. If another Buffer organization still uses the Buffer app in the same Slack workspace, the connected Slack users for that workspace stay until it is removed there too, and message records still expire after 30 days.
 
 ### 3\. How We May Use Your Personal Information
 
